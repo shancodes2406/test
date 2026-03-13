@@ -1,0 +1,9 @@
+p=int(input("Enter your physics marks."))
+c=int(input("Enter your chemistry marks."))
+b=int(input("Enter your biology marks."))
+m=int(input("Enter your maths marks."))
+e=int(input("Enter your english marks."))
+sum=p+c+b+m+e
+avg=sum/5
+print("Total marks =", sum)
+print("Percentage =", avg)
